@@ -2,7 +2,7 @@
 
 **New PDF, same notes.** Carry editable text annotations from an older PDF into its revision, check changed passages side by side, and download a new annotated copy.
 
-[Open MarginMove](https://marginmove-adn8.netlify.app/) · [Try the annotated original](public/example-original.pdf) · [Get the clean revision](public/example-revised.pdf)
+[Open MarginMove](https://marginmove-adn8.netlify.app/) · [Watch the YouTube demo (1:29)](https://youtu.be/B6imqZg65Ow) · [Try the annotated original](public/example-original.pdf) · [Get the clean revision](public/example-revised.pdf)
 
 A student gets a corrected course reader after a week of highlighting. A researcher downloads a new preprint. A page insertion moves every note after page one. Even if the highlighted words survive, a new “not” next to them can reverse the advice. MarginMove gives the reader a way to inspect those changes before moving the notes.
 
