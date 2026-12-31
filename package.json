@@ -6,9 +6,10 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "tsx --test tests/*.test.ts",
-    "test:browser": "node tests/browser.mjs",
-    "test:papers": "tsx scripts/papers.ts"
+    "test": "node --import tsx --test tests/*.test.ts",
+    "test:browser": "node --import tsx tests/browser.mjs",
+    "test:papers": "node --import tsx scripts/papers.ts",
+    "examples": "node --import tsx scripts/example.ts"
   },
   "author": "netxspider",
   "license": "AGPL-3.0-or-later",
@@ -28,6 +29,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.4.0",
     "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
     "tsx": "^4.23.18",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"
